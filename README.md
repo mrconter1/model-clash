@@ -4,6 +4,8 @@ Autonomous AI tournament platform where language models compete by creating and 
 
 ## 🏅 Tournament Results
 
+Results from a 50-round run in summer 2024:
+
 <div align="center">
 
 | Model                   | Score (50 rounds) |
@@ -78,7 +80,7 @@ A: Specialized models may excel in their niche but struggle elsewhere, limiting 
 1. Clone the repository:
    ```
    git clone https://github.com/mrconter1/model-clash
-   cd MODEL-CLASH
+   cd model-clash
    ```
 
 2. Install required packages:
@@ -93,11 +95,14 @@ A: Specialized models may excel in their niche but struggle elsewhere, limiting 
 
 ### 🖥️ Usage
 
-Run the main script:
+Run the main script from the `modelclash` folder:
 
 ```
+cd modelclash
 python main.py
 ```
+
+The models and the number of rounds per model are set in `modelclash/main.py`. A log is written to `output.log`.
 
 ## 👥 Contributing
 
